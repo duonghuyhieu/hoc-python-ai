@@ -37,11 +37,11 @@ pip install -r requirements-torch.txt --index-url https://download.pytorch.org/w
 
 ## Các bài dự án
 
-0/7 bài đã có code (khóa 80 ngày).
+1/7 bài đã có code (khóa 80 ngày).
 
 | Ngày | Bài | Code |
 |---:|---|---|
-| 13 | MINI: báo cáo doanh thu tiệm bánh ngọt bằng Python thuần | ⏳ sắp có |
+| 13 | MINI: báo cáo doanh thu tiệm bánh ngọt bằng Python thuần | [✅ ngay-13](ngay-13/) |
 | 34 | DỰ ÁN CẤP 1 (1/2): đơn hàng livestream — làm sạch dữ liệu | ⏳ sắp có |
 | 35 | DỰ ÁN CẤP 1 (2/2): đơn hàng livestream — báo cáo, biểu đồ chữ | ⏳ sắp có |
 | 52 | DỰ ÁN CẤP 2 (1/2): hội viên hồ bơi bỏ gói — khám dữ liệu, mốc so sánh | ⏳ sắp có |
